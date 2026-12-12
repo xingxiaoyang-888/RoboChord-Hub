@@ -20,6 +20,9 @@ robochord workflow official/buffered-sort/workflow.yaml --out runs/buffered
 
 ## 官方工作流
 
+[参考数据集](https://huggingface.co/datasets/RoboChord/robochord-traces)收录了下列 8 个工作流的 11 条轨迹，其中 6 条来自符号桌面环境，5 条来自 MuJoCo。
+想看机器人怎样运动，可以在 [Replay Lab](https://huggingface.co/spaces/RoboChord/RoboChord-Showcase) 里逐帧查看 4 段预先录制的 MuJoCo 实验。
+
 | 工作流 | 观察重点 | 依赖 |
 | --- | --- | --- |
 | [抓取反馈分支](official/feedback-sort) | 何时直接执行规则，跳过模型调用 | core |
@@ -42,4 +45,4 @@ robochord workflow official/buffered-sort/workflow.yaml --out runs/buffered
 3. 记录运行条件、对照组、值得查看的一步和局限。沿用他人的设计时填写 `derived_from`，保留原作者署名。
 4. 执行 `robochord share check community/<id>` 和 `python tools/check.py`，再发起 Pull Request。自动检查不会执行投稿者的工作流。
 
-可复现的失败也欢迎投稿。[展示作品](https://github.com/xingxiaoyang-888/RoboChord/discussions/categories/show-and-tell) · [研究交流](https://github.com/xingxiaoyang-888/RoboChord/discussions/categories/general) · [提出需求](https://github.com/xingxiaoyang-888/RoboChord/discussions/categories/ideas)
+可复现的失败也欢迎投稿。[展示作品](https://github.com/xingxiaoyang-888/RoboChord/discussions/categories/show-and-tell) · [研究交流](https://github.com/xingxiaoyang-888/RoboChord/discussions/categories/general) · [提出需求](https://github.com/xingxiaoyang-888/RoboChord/discussions/categories/ideas) · [模型与数据集合集](https://huggingface.co/RoboChord)

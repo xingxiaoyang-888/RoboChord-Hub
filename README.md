@@ -23,6 +23,9 @@ actions. Their decision boundaries differ.
 
 ## Official workflows
 
+The [reference dataset](https://huggingface.co/datasets/RoboChord/robochord-traces) contains 11 traces from these eight workflows, six on a symbolic tabletop and five in MuJoCo.
+For a visual walkthrough, [Replay Lab](https://huggingface.co/spaces/RoboChord/RoboChord-Showcase) lets you step through four recorded MuJoCo episodes in your browser.
+
 | Workflow | ID | Inspect | Profile | Seeds | Steps | Calls |
 | --- | --- | --- | --- | --- | ---: | ---: |
 | [Place from feedback](official/feedback-sort/) | `feedback-sort` | Follow a rule from observation to placement | `core` | 2, 7 | 6 | 3 |
@@ -61,6 +64,7 @@ are outside these checks.
 
 A useful contribution isolates one decision another lab can question or change.
 Tell us when the design breaks. A reproducible counterexample is welcome.
+Explore our [model and dataset collections](https://huggingface.co/RoboChord) for ideas to try in your harness.
 Only reviewed entries are labeled official. External profiles may require local
 models and extra dependencies. Read each card before running a workflow.
 
