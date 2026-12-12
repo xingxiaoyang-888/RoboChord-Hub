@@ -1,0 +1,4 @@
+model: {provider: demo}
+harness: {type: stepwise}
+environment: {backend: scene, scene: sort, rgb: false}
+evaluation: {seed: 7, max_steps: 60}

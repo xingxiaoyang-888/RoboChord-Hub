@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "fetch-control",
+  "title": "Track a held target on Fetch",
+  "author": "RoboChord",
+  "summary": "Measure how fresh feedback changes motor commands between policy updates.",
+  "license": "MIT",
+  "profile": "sim",
+  "tags": [
+    "mujoco",
+    "fetch",
+    "system210"
+  ]
+}

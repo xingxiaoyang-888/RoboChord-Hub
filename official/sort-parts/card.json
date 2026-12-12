@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "sort-parts",
+  "title": "Sort two parts into separate zones",
+  "author": "RoboChord",
+  "summary": "Check that the disk stays in its zone while the gantry transports the cube.",
+  "license": "MIT",
+  "profile": "sim",
+  "tags": [
+    "mujoco",
+    "sorting",
+    "contact"
+  ]
+}

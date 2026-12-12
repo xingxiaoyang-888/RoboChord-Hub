@@ -1,0 +1,23 @@
+name: Reproduction report
+description: Report a difference between a workflow card and your local run
+title: "[Reproduction] "
+body:
+  - type: input
+    id: workflow
+    attributes:
+      label: Workflow ID and Hub commit
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Command, seed, operating system and RoboChord revision
+      description: Omit credentials and private paths.
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy
+    attributes:
+      label: First decision or contact where results diverge
+    validations:
+      required: true

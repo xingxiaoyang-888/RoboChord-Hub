@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "stack-chunked",
+  "title": "Batch the same stack trajectory",
+  "author": "RoboChord",
+  "summary": "Compare three-waypoint proposals with single-waypoint calls on the same stack task.",
+  "license": "MIT",
+  "profile": "sim",
+  "tags": [
+    "mujoco",
+    "stacking",
+    "chunked"
+  ],
+  "derived_from": "stack-stepwise"
+}

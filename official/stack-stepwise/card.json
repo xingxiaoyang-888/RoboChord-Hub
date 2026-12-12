@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "stack-stepwise",
+  "title": "Inspect a grasp one step at a time",
+  "author": "RoboChord",
+  "summary": "Trace when two finger pads lift the cube and the movable base takes its weight.",
+  "license": "MIT",
+  "profile": "sim",
+  "tags": [
+    "mujoco",
+    "stacking",
+    "stepwise"
+  ]
+}

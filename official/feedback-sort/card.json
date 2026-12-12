@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "feedback-sort",
+  "title": "Place from feedback",
+  "author": "RoboChord",
+  "summary": "Let a graph ask a policy for picks and route observed colors directly to placement.",
+  "license": "MIT",
+  "profile": "core",
+  "tags": [
+    "graph",
+    "tabletop",
+    "feedback"
+  ]
+}

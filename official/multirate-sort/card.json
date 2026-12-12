@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "multirate-sort",
+  "title": "Trace a three-rate decision loop",
+  "author": "RoboChord",
+  "summary": "Watch a planner refresh its goal while the policy buffer still holds a placement.",
+  "license": "MIT",
+  "profile": "core",
+  "tags": [
+    "system210",
+    "tabletop",
+    "scheduling"
+  ]
+}

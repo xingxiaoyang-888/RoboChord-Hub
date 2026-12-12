@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "buffered-sort",
+  "title": "Queue three actions",
+  "author": "RoboChord",
+  "summary": "Commit to three symbolic actions per policy call and inspect the mid-grasp handoff.",
+  "license": "MIT",
+  "profile": "core",
+  "tags": [
+    "chunked",
+    "tabletop",
+    "feedback"
+  ],
+  "derived_from": "feedback-sort"
+}

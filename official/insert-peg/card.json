@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "insert-peg",
+  "title": "Seat a peg in a socket",
+  "author": "RoboChord",
+  "summary": "Separate horizontal alignment from vertical seating in a contact-driven insertion.",
+  "license": "MIT",
+  "profile": "sim",
+  "tags": [
+    "mujoco",
+    "insertion",
+    "contact"
+  ]
+}

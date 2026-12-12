@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Research and design questions
+    url: https://github.com/xingxiaoyang-888/RoboChord/discussions/categories/q-a
+    about: Ask about a harness, robot interface or workflow.
+  - name: Show a design
+    url: https://github.com/xingxiaoyang-888/RoboChord/discussions/categories/show-and-tell
+    about: Share what you tried before preparing a pull request.
